@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supercomputador Gamer - Bootstrap 5.3.8</title>
+    <!--colocamos el vinculo al CSS de bootstrap-->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <!--estilos propios (pocos) para el tema gamer-->
+    <style>
+        body { background-color: #0d0f14; }
+        [id] { scroll-margin-top: 70px; }
+        .navbar { border-bottom: 2px solid #dc3545; }
+        .carousel-item img { height: 480px; object-fit: contain; background-color: #000; }
+        .card { background-color: #161920; border-color: #2a2e38; }
+        .card-header { border-bottom: 2px solid #dc3545; }
+        footer { border-top: 2px solid #dc3545; }
+    </style>
+</head>
+<body>
+
+    <!--HEADER con el NAVBAR (menu de 5 opciones)-->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark sticky-top" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-danger" href="#inicio">SuperPC Gamer</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#procesador">Procesador</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#grafica">Tarjeta gráfica</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#memoria">Memoria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!--CAROUSEL con 5 imagenes locales (carpeta img/)-->
+        <section id="inicio" class="container my-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <h1 class="h2 text-center mb-3">Componentes de un supercomputador gamer</h1>
+                    <div id="carruselPC" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carruselPC" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+                            <button type="button" data-bs-target="#carruselPC" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+                            <button type="button" data-bs-target="#carruselPC" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+                            <button type="button" data-bs-target="#carruselPC" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+                            <button type="button" data-bs-target="#carruselPC" data-bs-slide-to="4" aria-label="Imagen 5"></button>
+                        </div>
+                        <div class="carousel-inner rounded">
+                            <figure class="carousel-item active m-0">
+                                <img src="img/IMG1.webp" class="d-block w-100" alt="Tarjeta gráfica RTX 5090">
+                                <figcaption class="bg-dark text-center py-2 px-3">
+                                    <h2 class="h5">NVIDIA GeForce RTX 5090</h2>
+                                    <p>La tarjeta gráfica más potente para gaming y IA.</p>
+                                </figcaption>
+                            </figure>
+                            <figure class="carousel-item m-0">
+                                <img src="img/IMG2.webp" class="d-block w-100" alt="Procesador Intel Core Ultra 9">
+                                <figcaption class="bg-dark text-center py-2 px-3">
+                                    <h2 class="h5">Intel Core Ultra 9 285K</h2>
+                                    <p>24 núcleos para jugar y transmitir al mismo tiempo.</p>
+                                </figcaption>
+                            </figure>
+                            <figure class="carousel-item m-0">
+                                <img src="img/IMG3.jpg" class="d-block w-100" alt="Memoria RAM DDR5">
+                                <figcaption class="bg-dark text-center py-2 px-3">
+                                    <h2 class="h5">Memoria RAM DDR5</h2>
+                                    <p>Alta velocidad y gran capacidad para multitarea.</p>
+                                </figcaption>
+                            </figure>
+                            <figure class="carousel-item m-0">
+                                <img src="img/IMG4.webp" class="d-block w-100" alt="Refrigeración líquida">
+                                <figcaption class="bg-dark text-center py-2 px-3">
+                                    <h2 class="h5">Refrigeración líquida</h2>
+                                    <p>Mantiene el procesador frío aunque esté a tope.</p>
+                                </figcaption>
+                            </figure>
+                            <figure class="carousel-item m-0">
+                                <img src="img/IMG5.webp" class="d-block w-100" alt="Gabinete gamer con luces RGB">
+                                <figcaption class="bg-dark text-center py-2 px-3">
+                                    <h2 class="h5">Gabinete gamer RGB</h2>
+                                    <p>Vidrio templado, buen flujo de aire y mucho estilo.</p>
+                                </figcaption>
+                            </figure>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carruselPC" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carruselPC" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--6 CARDS con datos diferentes (sistema de grillas)-->
+        <section class="container my-5" aria-labelledby="titulo-componentes">
+            <h2 id="titulo-componentes" class="text-center mb-4">Componentes principales</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                <div class="col">
+                    <article class="card h-100" id="procesador">
+                        <header class="card-header"><h3 class="h5 mb-0">Procesador (CPU)</h3></header>
+                        <div class="card-body">
+                            <h4 class="h6 text-danger">Intel Core Ultra 9 285K</h4>
+                            <ul class="mb-0">
+                                <li>24 núcleos (8 P-cores + 16 E-cores)</li>
+                                <li>Hasta 5.7 GHz de frecuencia turbo</li>
+                                <li>Socket LGA 1851</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100" id="grafica">
+                        <header class="card-header"><h3 class="h5 mb-0">Tarjeta gráfica (GPU)</h3></header>
+                        <div class="card-body">
+                            <h4 class="h6 text-danger">NVIDIA GeForce RTX 5090</h4>
+                            <ul class="mb-0">
+                                <li>32 GB de memoria GDDR7</li>
+                                <li>21,760 núcleos CUDA (arquitectura Blackwell)</li>
+                                <li>Consumo de hasta 575 W</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100" id="memoria">
+                        <header class="card-header"><h3 class="h5 mb-0">Memoria RAM</h3></header>
+                        <div class="card-body">
+                            <h4 class="h6 text-danger">DDR5 64 GB (2 x 32 GB)</h4>
+                            <ul class="mb-0">
+                                <li>Velocidad de 6000 MT/s o más</li>
+                                <li>Latencia CL30</li>
+                                <li>Compatible con perfiles XMP / EXPO</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100">
+                        <header class="card-header"><h3 class="h5 mb-0">Almacenamiento</h3></header>
+                        <div class="card-body">
+                            <h4 class="h6 text-danger">SSD NVMe PCIe 5.0 de 2 TB</h4>
+                            <ul class="mb-0">
+                                <li>Lectura de hasta 14,000 MB/s</li>
+                                <li>Formato M.2 2280</li>
+                                <li>Carga de juegos casi instantánea</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100">
+                        <header class="card-header"><h3 class="h5 mb-0">Placa madre</h3></header>
+                        <div class="card-body">
+                            <h4 class="h6 text-danger">Chipset Intel Z890</h4>
+                            <ul class="mb-0">
+                                <li>Formato ATX con 4 ranuras DDR5</li>
+                                <li>Ranura PCIe 5.0 x16 para la GPU</li>
+                                <li>Wi-Fi 7 y Bluetooth integrados</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col">
+                    <article class="card h-100">
+                        <header class="card-header"><h3 class="h5 mb-0">Fuente de poder y enfriamiento</h3></header>
+                        <div class="card-body">
+                            <h4 class="h6 text-danger">1000 W 80 Plus Platinum + AIO 360 mm</h4>
+                            <ul class="mb-0">
+                                <li>Fuente modular con conector 12V-2x6</li>
+                                <li>Radiador de 360 mm con 3 ventiladores</li>
+                                <li>Mantiene temperaturas bajas a plena carga</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+        </section>
+
+        <!--FORMULARIO DE CONTACTO-->
+        <section id="contacto" class="container my-5" aria-labelledby="titulo-contacto">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8">
+                    <h2 id="titulo-contacto" class="text-center mb-4">Formulario de contacto</h2>
+                    <form id="formContacto" action="#" method="post">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="telefono" class="form-label">Teléfono</label>
+                                <input type="tel" class="form-control" id="telefono" name="telefono" placeholder="70000000">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="interes" class="form-label">Componente de interés</label>
+                                <select class="form-select" id="interes" name="interes">
+                                    <option selected>Selecciona una opción</option>
+                                    <option value="cpu">Procesador</option>
+                                    <option value="gpu">Tarjeta gráfica</option>
+                                    <option value="ram">Memoria RAM</option>
+                                    <option value="ssd">Almacenamiento</option>
+                                    <option value="pc">PC armada completa</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu consulta aquí" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="acepto" required>
+                                    <label class="form-check-label" for="acepto">Acepto que me contacten por correo</label>
+                                </div>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-danger px-5">Enviar mensaje</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!--boton original con bootstrap-->
+        <section class="container my-4 text-center">
+            <input class="btn btn-danger " type="submit" value="Boton con bootstrap">
+        </section>
+
+    </main>
+
+    <!--PIE DE PAGINA (footer)-->
+    <footer class="bg-dark pt-4 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h2 class="h5 text-danger">SuperPC Gamer</h2>
+                    <p class="mb-0">Página sobre los componentes de un supercomputador gamer, hecha con Bootstrap 5.3.8 local.</p>
+                </div>
+                <nav class="col-6 col-md-4" aria-label="Enlaces de interés">
+                    <h2 class="h5 text-danger">Enlaces</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li><a class="link-light" href="https://www.nvidia.com/" target="_blank" rel="noopener">NVIDIA GeForce</a></li>
+                        <li><a class="link-light" href="https://www.intel.com/" target="_blank" rel="noopener">Intel</a></li>
+                        <li><a class="link-light" href="https://www.corsair.com/" target="_blank" rel="noopener">Corsair</a></li>
+                        <li><a class="link-light" href="https://www.techpowerup.com/" target="_blank" rel="noopener">TechPowerUp</a></li>
+                        <li><a class="link-light" href="https://www.tomshardware.com/" target="_blank" rel="noopener">Tom's Hardware</a></li>
+                    </ul>
+                </nav>
+                <address class="col-6 col-md-4 mb-0">
+                    <h2 class="h5 text-danger">Datos del estudiante</h2>
+                    <p class="mb-0">
+                        Estudiante: Jose (poner apellido)<br>
+                        Materia: (poner nombre de la materia)<br>
+                        Universidad del Valle (Univalle)<br>
+                        Docente: (poner nombre del docente)
+                    </p>
+                </address>
+            </div>
+            <hr>
+            <p class="text-center small mb-0">&copy; 2026 - Tarea de Bootstrap 5.3.8</p>
+        </div>
+    </footer>
+
+    <!--colocamos el vinculo al JS de bootstrap-->
+     <!--utilizamos la etiqueta script:-->
+     <script>
+        //aqui codigo javascrip
+        let x = "univalle"
+
+        //evitamos que el formulario recargue la pagina y mostramos un mensaje
+        document.getElementById("formContacto").addEventListener("submit", function (e) {
+            e.preventDefault();
+            alert("Gracias, " + document.getElementById("nombre").value + ". Tu mensaje fue enviado.");
+            this.reset();
+        });
+     </script>
+      <!--incluir JS externo con src-->
+      <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

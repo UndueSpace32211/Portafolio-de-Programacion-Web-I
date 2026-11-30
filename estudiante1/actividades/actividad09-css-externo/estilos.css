@@ -1,0 +1,69 @@
+/*aqui colocamos puros reglas css*/
+/*Utilizampos selectores para aplicar reglas css*/
+#descripcion1{
+    color: azure;
+    background-color: rgb(15, 87, 6);
+    font-family: 'Courier New', Courier, monospace;/*tipo de fuente*/
+    font-size: 12px;/*tamaño del texto*/
+    font-style: italic;/*cursiva*/
+    font-weight: bold;/*negrilla*/
+}
+.titulo1{
+    color: rgb(133, 13, 13);
+    background-color: rgb(215, 250, 245);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.titulo2{
+     color: rgb(133, 13, 13);
+    background-color: rgb(250, 215, 215);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+#descripcion2{
+    color: azure;
+    background-color: rgb(15, 119, 119);
+    font-family: 'Times New Roman', Times, serif, Courier, monospace;/*tipo de fuente*/
+    font-size: 14px;/*tamaño del texto*/
+    font-style: italic;/*cursiva*/
+    font-weight: bold;/*negrilla*/
+
+}
+#descripcion3{
+    color: azure;
+    background-color: rgb(206, 58, 211);
+    font-family: Georgia, 'Times New Roman', Times, serif, Courier, monospace;/*tipo de fuente*/
+    font-size: 12px;/*tamaño del texto*/
+    font-style: italic;/*cursiva*/
+    font-weight: bold;/*negrilla*/
+
+}
+#descripcion4{
+    color: azure;
+    background-color: rgb(177, 199, 192);
+    font-family: Georgia, 'Times New Roman', Times, serif, Courier, monospace;/*tipo de fuente*/
+    font-size: 14px;/*tamaño del texto*/
+    font-style: italic;/*cursiva*/
+    font-weight: bold;/*negrilla*/
+
+}
+#descripcion5{
+    color: azure;
+    background-color: rgb(26, 26, 41);
+    font-family: Arial, Helvetica, sans-serif, Courier, monospace;/*tipo de fuente*/
+    font-size: 12px;/*tamaño del texto*/
+    font-style: italic;/*cursiva*/
+    font-weight: bold;/*negrilla*/
+
+}
+/*seleccionana los productos para aplicar diferentes reglas CSS,
+-color
+-background color
+-font family
+-fotn size
+-font style
+-font weight
+*/

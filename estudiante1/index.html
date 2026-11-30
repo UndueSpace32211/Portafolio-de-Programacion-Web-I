@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jose Wilson Lucana Gomez | Portafolio</title>
+  <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark barra sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Programación Web I</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto me-md-3">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="../estudiante1/index.html">Jose Wilson</a></li>
+          <li class="nav-item"><a class="nav-link" href="../estudiante2/index.html">Alejandro</a></li>
+        </ul>
+        <button class="btn btn-sm btn-outline-light" id="btnTema" type="button">Modo oscuro</button>
+      </div>
+    </div>
+  </nav>
+  <header class="portada">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-8">
+          <p class="text-suave mb-1">Estudiante 1 · Ingeniería de Sistemas</p>
+          <h1 class="display-5 fw-bold">Hola, soy <span class="resaltado">Jose Wilson Lucana Gomez</span></h1>
+          <p class="text-suave">Estas son mis actividades de Programación Web I, ordenadas por unidad y por fecha, desde los primeros ejercicios de HTML hasta JavaScript y GitHub.</p>
+          <a class="btn btn-principal" href="#actividades">Ver actividades</a>
+        </div>
+        <div class="col-md-4 text-center"><img class="foto-perfil" src="img/perfil.png" alt="Fotografía de Jose Wilson"></div>
+      </div>
+    </div>
+  </header>
+  <main class="container pb-5" id="actividades">
+    <h2 class="mt-4">Mis actividades</h2>
+    <div class="row g-3 align-items-center mb-2">
+      <div class="col-lg-4"><input class="form-control" id="buscador" type="search" placeholder="Buscar actividad" aria-label="Buscar actividad"></div>
+      <div class="col-lg-8 d-flex flex-wrap gap-2">
+        <button class="btn btn-sm btn-outline-secondary filtro active" type="button" aria-pressed="true" data-filtro="todos">Todas</button>
+        <button class="btn btn-sm btn-outline-secondary filtro" type="button" aria-pressed="false" data-filtro="u1">Unidad 1</button>
+        <button class="btn btn-sm btn-outline-secondary filtro" type="button" aria-pressed="false" data-filtro="u2">Unidad 2</button>
+        <button class="btn btn-sm btn-outline-secondary filtro" type="button" aria-pressed="false" data-filtro="u3">Unidad 3</button>
+        <button class="btn btn-sm btn-outline-secondary filtro" type="button" aria-pressed="false" data-filtro="u4">Unidad 4</button>
+        <button class="btn btn-sm btn-outline-secondary filtro" type="button" aria-pressed="false" data-filtro="u5">Unidad 5</button>
+      </div>
+    </div>
+    <p class="text-suave" id="conteo" aria-live="polite"></p>
+    <section class="unidad mt-5">
+      <h2 class="h3 mb-3">Unidad 1: Introducción a la web</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-4" data-tipo="u1">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad01-internet-y-web/img/captura.png" alt="Captura de pantalla: Internet y web" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Investigación</span> <span class="etiqueta">10 de agosto</span></p>
+              <h3 class="h5">01. Internet y web</h3>
+              <p class="text-suave">Consulta de direcciones IP con nslookup, ejemplos de sistemas web, navegadores poco conocidos y tipos de páginas web.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad01-internet-y-web/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u1">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad02-tipos-de-hosting/img/captura.png" alt="Captura de pantalla: Tipos de hosting" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Trabajo en grupo</span> <span class="etiqueta">13 de agosto</span></p>
+              <h3 class="h5">02. Tipos de hosting</h3>
+              <p class="text-suave">Informe e infografía sobre hosting VPS y cloud hosting: características, ventajas, desventajas, proveedores y precios.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad02-tipos-de-hosting/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u1">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad03-lenguajes-frontend/img/captura.png" alt="Captura de pantalla: Lenguajes de programación" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Investigación</span> <span class="etiqueta">21 de agosto</span></p>
+              <h3 class="h5">03. Lenguajes de programación</h3>
+              <p class="text-suave">Comparación de HTML, CSS, JavaScript, React, Vue, TypeScript, Elm, jQuery, Angular y Swift, con ventajas, desventajas y un ejemplo de código.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad03-lenguajes-frontend/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u1">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad04-servidores-correo/img/captura.png" alt="Captura de pantalla: Tipos de servidores: correo" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Trabajo en pareja</span> <span class="etiqueta">24 de agosto</span></p>
+              <h3 class="h5">04. Tipos de servidores: correo</h3>
+              <p class="text-suave">Investigación y presentación sobre servidores de correo: protocolos SMTP, POP3 e IMAP, software, seguridad e instalación. Hecho con Alejandro Ovando.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad04-servidores-correo/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="unidad mt-5">
+      <h2 class="h3 mb-3">Unidad 2: HTML y CSS</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad05-html-practica1/img/captura.png" alt="Captura de pantalla: HTML práctica 1" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">HTML</span> <span class="etiqueta">31 de agosto</span></p>
+              <h3 class="h5">05. HTML práctica 1</h3>
+              <p class="text-suave">Primera página con párrafos, títulos, listas ordenadas y desordenadas, imágenes externas y locales, enlaces e imagen con hipervínculo.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad05-html-practica1/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad06-html-tablas-formularios/img/captura.png" alt="Captura de pantalla: Tablas y formularios" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">HTML</span> <span class="etiqueta">11 de septiembre</span></p>
+              <h3 class="h5">06. Tablas y formularios</h3>
+              <p class="text-suave">Tabla con celdas combinadas mediante colspan y rowspan, y un formulario con los distintos tipos de input.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad06-html-tablas-formularios/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad07-html-auditoria/img/captura.png" alt="Captura de pantalla: Auditoría HTML" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">HTML</span> <span class="etiqueta">14 de septiembre</span></p>
+              <h3 class="h5">07. Auditoría HTML</h3>
+              <p class="text-suave">Inspección de AliExpress con las herramientas del navegador para identificar 35 etiquetas, su ubicación y su propósito.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad07-html-auditoria/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad08-css-style/img/captura.png" alt="Captura de pantalla: CSS y style" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">CSS</span> <span class="etiqueta">14 de septiembre</span></p>
+              <h3 class="h5">08. CSS y style</h3>
+              <p class="text-suave">Formas de incluir CSS en HTML: atributo style y selectores por etiqueta, identificador y clase, sobre tablas y formularios.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad08-css-style/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad09-css-externo/img/captura.png" alt="Captura de pantalla: CSS en archivo externo" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">CSS</span> <span class="etiqueta">17 de septiembre</span></p>
+              <h3 class="h5">09. CSS en archivo externo</h3>
+              <p class="text-suave">Tabla de componentes de computadora con los estilos en un archivo CSS externo enlazado desde el HTML.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad09-css-externo/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad10-css-modelo-cajas/img/captura.png" alt="Captura de pantalla: Modelo de cajas" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">CSS</span> <span class="etiqueta">18 de septiembre</span></p>
+              <h3 class="h5">10. Modelo de cajas</h3>
+              <p class="text-suave">Práctica de margin, padding, border, width, height y posicionamiento sobre distintos elementos.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad10-css-modelo-cajas/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u2">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad11-css-color-tipografia/img/captura.png" alt="Captura de pantalla: Color, tipografía e iconografía" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">CSS</span> <span class="etiqueta">23 de septiembre</span></p>
+              <h3 class="h5">11. Color, tipografía e iconografía</h3>
+              <p class="text-suave">Actividad fuera de horario: tres páginas de ejemplo sobre formatos de color, fuentes e iconos, con su documento de investigación.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad11-css-color-tipografia/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="unidad mt-5">
+      <h2 class="h3 mb-3">Unidad 3: Bootstrap</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-4" data-tipo="u3">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad12-bootstrap-1/img/captura.png" alt="Captura de pantalla: Bootstrap 1" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Bootstrap</span> <span class="etiqueta">9 de octubre</span></p>
+              <h3 class="h5">12. Bootstrap 1</h3>
+              <p class="text-suave">Primer ejercicio con Bootstrap: botones, tarjetas, sistema de grillas y comparación con un botón de estilo propio.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad12-bootstrap-1/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u3">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad13-bootstrap-local/img/captura.png" alt="Captura de pantalla: Bootstrap en local" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Bootstrap</span> <span class="etiqueta">12 de octubre</span></p>
+              <h3 class="h5">13. Bootstrap en local</h3>
+              <p class="text-suave">Sitio Supercomputador Gamer con Bootstrap en local: menú, carrusel, tarjetas y formulario de contacto.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad13-bootstrap-local/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u3">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad14-bootstrap-examples/img/captura.png" alt="Captura de pantalla: Bootstrap examples: álbum" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Bootstrap</span> <span class="etiqueta">15 de octubre</span></p>
+              <h3 class="h5">14. Bootstrap examples: álbum</h3>
+              <p class="text-suave">Álbum del Sistema Solar a partir del ejemplo Album, con una tarjeta por astro y selector de tema claro u oscuro.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad14-bootstrap-examples/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u3">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad15-infografia-bootstrap/img/captura.png" alt="Captura de pantalla: Infografía Bootstrap" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Infografía</span> <span class="etiqueta">16 de octubre</span></p>
+              <h3 class="h5">15. Infografía Bootstrap</h3>
+              <p class="text-suave">Cuatro infografías: uso por CDN y descarga, sistema de grillas, componentes listos para usar y sitios reales con Bootstrap.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad15-infografia-bootstrap/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="unidad mt-5">
+      <h2 class="h3 mb-3">Unidad 4: JavaScript</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-4" data-tipo="u4">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad16-js-selectores/img/captura.png" alt="Captura de pantalla: Selectores en JavaScript" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">JavaScript</span> <span class="etiqueta">23 de octubre</span></p>
+              <h3 class="h5">16. Selectores en JavaScript</h3>
+              <p class="text-suave">Página sobre el león que usa getElementById, getElementsByClassName, getElementsByTagName y getElementsByName, con su informe.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad16-js-selectores/index.html">Vista previa</a> <a class="ms-2" href="actividades/actividad16-js-selectores/selectores-informe.pdf" target="_blank" rel="noopener">Informe (PDF)</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u4">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad17-js-dom/img/captura.png" alt="Captura de pantalla: Manipulando el DOM" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">JavaScript</span> <span class="etiqueta">5 de noviembre</span></p>
+              <h3 class="h5">17. Manipulando el DOM</h3>
+              <p class="text-suave">Portafolio personal de varias páginas que cambia contenido, estilos, clases y atributos, escucha eventos y crea elementos.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad17-js-dom/index.html">Vista previa</a> <a class="ms-2" href="actividades/actividad17-js-dom/informe-dom.pdf" target="_blank" rel="noopener">Informe (PDF)</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u4">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad18-mapa-apis/img/captura.png" alt="Captura de pantalla: Mapas mentales: consumo de APIs" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">JavaScript</span> <span class="etiqueta">9 de noviembre</span></p>
+              <h3 class="h5">18. Mapas mentales: consumo de APIs</h3>
+              <p class="text-suave">Mapa mental hecho a mano con los conceptos del consumo de APIs REST desde JavaScript.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad18-mapa-apis/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="unidad mt-5">
+      <h2 class="h3 mb-3">Unidad 5: Git y GitHub</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-4" data-tipo="u5">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad19-infografia-git/img/captura.png" alt="Captura de pantalla: Sistemas de control de versiones" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Git</span> <span class="etiqueta">16 de noviembre</span></p>
+              <h3 class="h5">19. Sistemas de control de versiones</h3>
+              <p class="text-suave">Infografía sobre qué es Git, sus características, los comandos básicos y el trabajo en equipo con ramas.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad19-infografia-git/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u5">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad20-repositorio-github/img/captura.png" alt="Captura de pantalla: Repositorio en GitHub" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">GitHub</span> <span class="etiqueta">20 de noviembre</span></p>
+              <h3 class="h5">20. Repositorio en GitHub</h3>
+              <p class="text-suave">Proyecto del DOM versionado con commits y subido por terminal a un repositorio público de GitHub.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad20-repositorio-github/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u5">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad21-trabajo-colaborativo/img/captura.png" alt="Captura de pantalla: Trabajo colaborativo" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">GitHub</span> <span class="etiqueta">23 de noviembre</span></p>
+              <h3 class="h5">21. Trabajo colaborativo</h3>
+              <p class="text-suave">Sitio de servicios hecho en pareja con ramas y pull requests. Jose desarrolló la página principal y la pastelería; Alejandro, la jardinería.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad21-trabajo-colaborativo/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u5">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad22-alternativas-git/img/captura.png" alt="Captura de pantalla: Alternativas a Git y GitHub" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">Investigación</span> <span class="etiqueta">27 de noviembre</span></p>
+              <h3 class="h5">22. Alternativas a Git y GitHub</h3>
+              <p class="text-suave">Investigación sobre Mercurial, Bazaar, Fossil, Subversion, Perforce, GitLab, Bitbucket, Codeberg, Gitea y Forgejo.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad22-alternativas-git/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-4" data-tipo="u5">
+          <article class="caja proyecto h-100 d-flex flex-column">
+            <img src="actividades/actividad23-netacad-javascript/img/captura.png" alt="Captura de pantalla: Curso Netacad: JavaScript" loading="lazy">
+            <div class="p-3 d-flex flex-column flex-grow-1">
+              <p class="mb-2"><span class="etiqueta">JavaScript</span> <span class="etiqueta">29 de noviembre</span></p>
+              <h3 class="h5">23. Curso Netacad: JavaScript</h3>
+              <p class="text-suave">Curso JavaScript Esencial 1 de Cisco Networking Academy, con la prueba final aprobada.</p>
+              <div class="mt-auto"><a class="btn btn-principal btn-sm" href="actividades/actividad23-netacad-javascript/index.html">Vista previa</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="py-4 text-center">
+    <div class="container">Programación Web I · Universidad Privada del Valle · Santa Cruz de la Sierra · <span id="anio">2026</span></div>
+  </footer>
+  <script src="../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/principal.js"></script>
+</body>
+</html>

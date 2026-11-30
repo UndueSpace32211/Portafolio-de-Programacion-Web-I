@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    table{
+        background-color: brown;
+    }
+    input{
+        color: red;
+        background-color: orange;
+    }
+    /*SELECTOR POR IDENTIFICADOR*/
+    /*sE DEFINE el atributo */
+    #titulo1{
+        background-color: aqua;
+        color: rgb(34, 34, 31);
+    }
+    #Titulo2{
+        background-color: blue;
+        color: aliceblue;
+    }
+    #poema1{
+        color: bisque;
+    }
+    
+    #selector1{
+        color: bisque;
+    }
+    /*sleector por clase
+    Se define por el atributo class en el atributo*/
+    .dias{
+        color: beige;
+
+    }
+    .clase1{
+        color: azure;
+    }
+
+----------
+        /*selector por etiqueta*/
+    textarea{
+        background-color: rgb(217, 245, 205);
+        color: rgb(20, 90, 20);
+    }
+
+    /*para el formulario*/
+    #inputFecha{
+        background-color: rgb(15, 179, 190);
+        color: black;
+    }
+    .inputClase{
+        background-color: rgb(36, 165, 36);
+        color: rgb(10, 201, 10);
+    }
+------------
+
+</style>
+<body>
+    <!--1: utilizando el atributo style-->
+    <h2 style="color: rgb(65, 126, 161); background-color: rgb(40, 65, 65);">Incluyendo css al html</h2>
+    <h3 style="color: white; background-color: rgb(12, 156, 108);">Tabla de poemas</h3>
+        <table border="1">
+            <tr>
+                <td id="titulo1">
+                    POEMA
+                </td>
+                <td id="Titulo2">
+                    SELECTOR
+                </td>
+            </tr>
+            <tr>
+                <td id="poema1">
+                    ### Un nuevo comienzo###
+
+Cada día nace una esperanza,
+como el sol después de la lluvia,
+un pequeño sueño en el corazón
+que poco a poco se vuelve realidad.
+
+.</td>
+                <td id="selector1">
+                    <!--Selector por id(poema1)-->
+                    selector por poema
+                </td>
+            </tr>
+            <tr>
+                <td class="dias">
+                    No importa cuántas veces caiga,
+siempre habrá fuerzas para levantarme,
+porque los caminos más difíciles
+también pueden llevarme muy lejos.
+
+                </td>
+                <td class="clase1"">
+                    selector por clases
+                </td>
+            </tr>
+        </table><br>
+        <table border="1">
+            <tr>
+                <td>
+                    1
+                </td>
+                <td>2</td>
+            </tr>
+           <tr>
+               <td>3</td>
+               <td>4</td>
+           </tr>
+        </table><br>
+        <input type="text" value="texto ejemplo"  ><br>
+        <input type="text" value="otro input"  ><br>
+        <input type="text" value="otro otro input"  >
+
+
+        <!--crear un formulario con 2 inputs de diferente tipo,
+        seleccionar por id y clase para pintar
+        Agregar un textarea y pintar por nombre de etiqueta
+        -->
+
+        <form>
+            <label>Fecha:</label>
+            <input type="date" id="inputFecha"><br><br>
+
+            <label>Acepto términos:</label>
+            <input type="checkbox" class="inputClase"><br><br>
+
+            <label>Comentario:</label><br>
+            <textarea rows="4" cols="30">Escribe aquí tu comentario...</textarea>
+        </form>
+</body>
+</html>
