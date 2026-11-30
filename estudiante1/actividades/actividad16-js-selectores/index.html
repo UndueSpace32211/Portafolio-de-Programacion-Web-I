@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Leon - Selectores en JS</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; margin: 0; background: #fdf6e3; color: #222; }
+        header { background: #c68a2e; padding: 20px; text-align: center; color: white; }
+        header h1 { font-size: 2rem; margin: 0 0 8px; }
+        main { max-width: 1000px; margin: 20px auto; padding: 0 15px;
+               display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        section { background: white; border: 1px solid #ccc; padding: 15px; }
+        img { max-width: 100%; height: auto; display: block; margin: 10px auto; border: 1px solid #ccc; }
+        .dato { padding: 6px; border-left: 4px solid #c68a2e; margin: 8px 0; }
+        .resaltado { background: #ffe9a8; font-weight: bold; }
+        li { margin: 4px 0; }
+        button { padding: 8px 12px; margin: 4px 4px 4px 0; cursor: pointer; }
+        .mensaje { margin-top: 10px; font-style: italic; }
+        footer { text-align: center; padding: 15px; font-size: 14px; }
+
+        /* Tablet y celular: una sola columna */
+        @media (max-width: 800px) {
+            main { grid-template-columns: 1fr; }
+            header h1 { font-size: 1.6rem; }
+        }
+        /* Celular pequeno */
+        @media (max-width: 480px) {
+            button { width: 100%; margin: 4px 0; }
+            section { padding: 10px; }
+            header h1 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 id="titulo">El Leon (Panthera leo)</h1>
+        <p id="subtitulo">El rey de la sabana africana</p>
+    </header>
+
+    <main>
+
+        <!-- Seccion 1: getElementById -->
+        <section id="seccion-id">
+            <h2>1. Presentacion</h2>
+            <img src="imagenes/leon.webp" alt="Leon descansando en la sabana" width="260">
+            <p id="descripcion">El leon es un felino social que vive en grupos llamados manadas.</p>
+            <button id="btnTitulo">Cambiar titulo</button>
+            <button id="btnRestaurar">Restaurar titulo</button>
+            <p id="mensaje1" class="mensaje"></p>
+        </section>
+
+        <!-- Seccion 2: getElementsByClassName -->
+        <section id="seccion-clase">
+            <h2>2. Datos curiosos</h2>
+            <img src="imagenes/leon-caza.gif" alt="Leon corriendo en la sabana durante una cacería" width="400">
+            <p class="dato">Un leon puede dormir hasta 20 horas al dia.</p>
+            <p class="dato">Las leonas son las que cazan la mayor parte del tiempo.</p>
+            <p class="dato">El rugido de un leon se escucha a unos 8 km de distancia.</p>
+            <p class="dato">Una manada puede tener entre 5 y 40 leones.</p>
+            <button id="btnResaltar">Resaltar datos</button>
+            <button id="btnQuitar">Quitar resaltado</button>
+            <p id="mensaje2" class="mensaje"></p>
+        </section>
+
+        <!-- Seccion 3: getElementsByTagName -->
+        <section id="seccion-etiqueta">
+            <h2>3. Lo que come el leon</h2>
+            <img src="imagenes/huella.svg" alt="Huella de leon" width="120">
+            <ul>
+                <li>Cebras</li>
+                <li>Ñus</li>
+                <li>Bufalos</li>
+                <li>Antilopes</li>
+                <li>Jirafas jovenes</li>
+            </ul>
+            <button id="btnContar">Contar elementos</button>
+            <button id="btnNumerar">Numerar lista</button>
+            <p id="mensaje3" class="mensaje"></p>
+        </section>
+
+        <!-- Seccion 4: getElementsByName -->
+        <section id="seccion-name">
+            <h2>4. Donde puede vivir un leon?</h2>
+            <p>Marca los habitats que creas correctos:</p>
+            <form>
+                <label><input type="checkbox" name="habitat" value="Sabana"> Sabana</label><br>
+                <label><input type="checkbox" name="habitat" value="Pastizal"> Pastizal</label><br>
+                <label><input type="checkbox" name="habitat" value="Polo Norte"> Polo Norte</label><br>
+                <label><input type="checkbox" name="habitat" value="Selva densa"> Selva densa</label><br>
+                <label><input type="checkbox" name="habitat" value="Matorral"> Matorral</label><br>
+            </form>
+            <button id="btnHabitat">Ver seleccion</button>
+            <button id="btnLimpiar">Limpiar</button>
+            <p id="mensaje4" class="mensaje"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Jose Wilson Lucana Gomez - Programacion Web I - Universidad del Valle</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

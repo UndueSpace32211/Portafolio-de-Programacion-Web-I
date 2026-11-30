@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Huella de leon">
+  <rect width="200" height="200" fill="#fdf6e3"/>
+  <ellipse cx="100" cy="135" rx="44" ry="36" fill="#6e4a14"/>
+  <ellipse cx="50" cy="85" rx="16" ry="22" fill="#6e4a14"/>
+  <ellipse cx="85" cy="60" rx="16" ry="22" fill="#6e4a14"/>
+  <ellipse cx="120" cy="60" rx="16" ry="22" fill="#6e4a14"/>
+  <ellipse cx="152" cy="85" rx="16" ry="22" fill="#6e4a14"/>
+</svg>
