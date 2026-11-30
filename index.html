@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portafolio de Programación Web I | Jose Wilson y Alejandro</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-md navbar-dark barra sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Programación Web I</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto me-md-3">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="estudiante1/index.html">Jose Wilson</a></li>
+          <li class="nav-item"><a class="nav-link" href="estudiante2/index.html">Alejandro</a></li>
+        </ul>
+        <button class="btn btn-sm btn-outline-light" id="btnTema" type="button">Modo oscuro</button>
+      </div>
+    </div>
+  </nav>
+  <header class="portada">
+    <div class="container">
+      <p class="text-suave mb-1">Proyecto final · Ingeniería de Sistemas</p>
+      <h1 class="display-4 fw-bold">Portafolio digital de <span class="resaltado">Programación Web I</span></h1>
+      <p class="lead col-lg-8">Jose Wilson Lucana Gomez y Alejandro Ovando Ovando</p>
+      <p class="col-lg-8 text-suave">Este sitio reúne los trabajos, prácticas y actividades que hicimos durante el semestre.</p>
+      <a class="btn btn-principal" href="#integrantes">Ver portafolios</a>
+    </div>
+  </header>
+  <main class="container pb-5">
+    <section class="py-5">
+      <h2>Sobre la asignatura</h2>
+      <p class="text-suave">En Programación Web I aprendimos a construir sitios para la web, desde la estructura de una página hasta su publicación en Internet.</p>
+      <div class="row g-3">
+        <div class="col-6 col-lg-3"><div class="caja paso p-3 h-100"><strong>HTML</strong><br><span class="text-suave">Estructura</span></div></div>
+        <div class="col-6 col-lg-3"><div class="caja paso p-3 h-100"><strong>CSS y Bootstrap</strong><br><span class="text-suave">Diseño adaptable</span></div></div>
+        <div class="col-6 col-lg-3"><div class="caja paso p-3 h-100"><strong>JavaScript</strong><br><span class="text-suave">Interacción y DOM</span></div></div>
+        <div class="col-6 col-lg-3"><div class="caja paso p-3 h-100"><strong>Git y GitHub</strong><br><span class="text-suave">Versiones y equipo</span></div></div>
+      </div>
+    </section>
+    <section id="integrantes">
+      <h2 class="mb-4">Integrantes</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <article class="caja integrante h-100 text-center pb-4">
+            <div class="cabecera"></div>
+            <img class="avatar" src="estudiante1/img/perfil.png" alt="Fotografía de Jose Wilson Lucana Gomez">
+            <p class="text-suave mb-0 mt-3">Estudiante 1</p>
+            <h3 class="h4">Jose Wilson Lucana Gomez</h3>
+            <a class="btn btn-principal mt-2" href="estudiante1/index.html">Ver mis trabajos</a>
+          </article>
+        </div>
+        <div class="col-md-6">
+          <article class="caja integrante h-100 text-center pb-4">
+            <div class="cabecera"></div>
+            <span class="avatar avatar-letras" aria-hidden="true">AO</span>
+            <p class="text-suave mb-0 mt-3">Estudiante 2</p>
+            <h3 class="h4">Alejandro Ovando Ovando</h3>
+            <a class="btn btn-principal mt-2" href="estudiante2/index.html">Ver mis trabajos</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="py-4 text-center">
+    <div class="container">Programación Web I · Universidad Privada del Valle · Santa Cruz de la Sierra · <span id="anio">2026</span></div>
+  </footer>
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/principal.js"></script>
+</body>
+</html>
