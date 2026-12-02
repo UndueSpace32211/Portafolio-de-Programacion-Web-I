@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10101c">
+  <meta name="description" content="GameVerse: enciclopedia interactiva de personajes de videojuegos.">
+  <title>GameVerse | Universo Gamer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="fondo-luz luz-uno"></div>
+  <div class="fondo-luz luz-dos"></div>
+
+  <header class="barra-superior">
+    <a class="marca" href="#" aria-label="GameVerse, inicio">
+      <span class="marca-icono">G<span>V</span></span>
+      <span class="marca-texto">GAME<span>VERSE</span></span>
+    </a>
+
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a class="nav-enlace activo" href="#inicio">Inicio</a>
+      <a class="nav-enlace" href="#catalogo">Personajes</a>
+      <button class="nav-enlace nav-boton" id="navFavoritos" type="button">
+        ★ Favoritos
+      </button>
+    </nav>
+
+    <a href="#catalogo" class="boton-nav">
+      Explorar <span>↗</span>
+    </a>
+  </header>
+
+  <main>
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <div class="etiqueta-superior">
+          <span class="punto-vivo"></span>
+          TU PRÓXIMA AVENTURA COMIENZA AQUÍ
+        </div>
+
+        <h1>
+          EXPLORA EL<br>
+          <span class="texto-degradado">UNIVERSO GAMER</span>
+        </h1>
+
+        <p class="hero-descripcion">
+          Descubre héroes, villanos y leyendas. Explora sus historias,
+          conoce sus habilidades y encuentra a tus personajes favoritos
+          en un solo lugar.
+        </p>
+
+        <div class="hero-acciones">
+          <a href="#catalogo" class="boton-principal">
+            Explorar personajes <span>→</span>
+          </a>
+          <div class="hero-nota">
+            <span class="nota-icono">✦</span>
+            <span>Tu enciclopedia de videojuegos</span>
+          </div>
+        </div>
+
+        <div class="hero-mini-datos">
+          <div>
+            <strong>40<span>+</span></strong>
+            <small>Personajes</small>
+          </div>
+          <div class="mini-separador"></div>
+          <div>
+            <strong>04</strong>
+            <small>Universos gamer</small>
+          </div>
+          <div class="mini-separador"></div>
+          <div>
+            <strong>∞</strong>
+            <small>Aventuras</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Universos de videojuegos">
+        <div class="orb orb-externo"></div>
+        <div class="orb orb-interno"></div>
+        <div class="hero-emblema">
+          <span class="emblema-destello">✦</span>
+          <span class="emblema-letras">GV</span>
+          <span class="emblema-subtitulo">GAMEVERSE</span>
+        </div>
+        <div class="flotante flotante-arriba">
+          <span class="flotante-icono morado">✧</span>
+          <span><strong>Descubre</strong><small>Nuevos personajes</small></span>
+        </div>
+        <div class="flotante flotante-abajo">
+          <span class="flotante-icono rosa">★</span>
+          <span><strong>Tu colección</strong><small>Guarda favoritos</small></span>
+        </div>
+        <div class="decoracion decoracion-uno">✦</div>
+        <div class="decoracion decoracion-dos">✧</div>
+      </div>
+    </section>
+
+    <!-- UNIVERSOS -->
+    <section class="universos seccion">
+      <div class="encabezado-seccion">
+        <div>
+          <span class="sobretitulo">ELIGE TU DESTINO</span>
+          <h2>Universos <span class="texto-degradado">legendarios</span></h2>
+        </div>
+        <p>Cuatro mundos. Decenas de historias.</p>
+      </div>
+
+      <div class="universos-grid">
+        <a class="universo-card universo-mk" href="#catalogo"
+           data-universo="Mortal Kombat">
+          <span class="universo-numero">01 / COMBATE</span>
+          <span class="universo-simbolo">☯</span>
+          <span class="universo-nombre">Mortal Kombat</span>
+          <span class="universo-descripcion">Honor, poder y venganza</span>
+          <span class="universo-ir">Explorar universo ↗</span>
+        </a>
+
+        <a class="universo-card universo-mario" href="#catalogo"
+           data-universo="Super Mario">
+          <span class="universo-numero">02 / AVENTURA</span>
+          <span class="universo-simbolo">🍄</span>
+          <span class="universo-nombre">Super Mario</span>
+          <span class="universo-descripcion">Un reino lleno de sorpresas</span>
+          <span class="universo-ir">Explorar universo ↗</span>
+        </a>
+
+        <a class="universo-card universo-pokemon" href="#catalogo"
+           data-universo="Pokémon">
+          <span class="universo-numero">03 / ENTRENAMIENTO</span>
+          <span class="universo-simbolo">◉</span>
+          <span class="universo-nombre">Pokémon</span>
+          <span class="universo-descripcion">Atrapa, entrena y evoluciona</span>
+          <span class="universo-ir">Explorar universo ↗</span>
+        </a>
+
+        <a class="universo-card universo-sonic" href="#catalogo"
+           data-universo="Sonic the Hedgehog">
+          <span class="universo-numero">04 / VELOCIDAD</span>
+          <span class="universo-simbolo">⚡</span>
+          <span class="universo-nombre">Sonic</span>
+          <span class="universo-descripcion">Velocidad sin límites</span>
+          <span class="universo-ir">Explorar universo ↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="catalogo seccion" id="catalogo">
+      <div class="encabezado-seccion catalogo-titulo">
+        <div>
+          <span class="sobretitulo">LA ENCICLOPEDIA</span>
+          <h2>Encuentra tu <span class="texto-degradado">personaje</span></h2>
+          <p class="seccion-descripcion">
+            Explora sus historias, habilidades y características.
+          </p>
+        </div>
+        <div class="catalogo-insignia">
+          <span>✦</span>
+          <div><strong>PLAYER 01</strong><small>Explorador del multiverso</small></div>
+        </div>
+      </div>
+
+      <div class="panel-filtros">
+        <div class="buscador-contenedor">
+          <span class="buscador-icono" aria-hidden="true">⌕</span>
+          <input
+            id="buscador"
+            type="search"
+            placeholder="Busca un personaje, poder o universo..."
+            autocomplete="off"
+            aria-label="Buscar personajes">
+          <span class="atajo-tecla">BUSCAR</span>
+        </div>
+
+        <div class="filtros-secundarios">
+          <label class="campo-filtro">
+            <span>UNIVERSO</span>
+            <select id="filtroFranquicia">
+              <option value="todas">Todos los universos</option>
+            </select>
+          </label>
+
+          <label class="campo-filtro">
+            <span>ORDENAR</span>
+            <select id="orden">
+              <option value="az">Nombre: A - Z</option>
+              <option value="za">Nombre: Z - A</option>
+            </select>
+          </label>
+
+          <button id="btnFavoritos" class="boton-filtro" type="button"
+                  aria-pressed="false">
+            <span>★</span> Solo favoritos
+          </button>
+
+          <button id="btnReset" class="boton-limpiar" type="button"
+                  title="Restablecer los filtros">
+            ↺ <span>Limpiar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="resultados-barra">
+        <div class="resultados-texto">
+          <span class="resultados-punto"></span>
+          <p id="contador" aria-live="polite">Cargando personajes...</p>
+        </div>
+
+        <div class="vista-opciones">
+          <span>VISTA</span>
+          <label class="radio-vista">
+            <input type="radio" name="densidad" value="comodo" checked>
+            <span>▦ Cómoda</span>
+          </label>
+          <label class="radio-vista">
+            <input type="radio" name="densidad" value="compacto">
+            <span>▤ Compacta</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="contenedor" class="personajes-grid">
+        <!-- JavaScript genera las tarjetas aquí -->
+      </div>
+
+      <div id="mensajeVacio" class="estado-vacio" hidden>
+        <span class="vacio-icono">⌕</span>
+        <h3>No encontramos ese personaje</h3>
+        <p>Prueba con otro nombre o cambia los filtros.</p>
+        <button class="boton-principal" type="button"
+                onclick="document.getElementById('btnReset').click()">
+          Ver todos los personajes
+        </button>
+      </div>
+
+      <div class="herramientas">
+        <div class="herramientas-texto">
+          <span class="sobretitulo">EXTRAS DEL EXPLORADOR</span>
+          <h3>Tu centro de herramientas</h3>
+          <p>Consulta datos de la página y resalta tus tarjetas favoritas.</p>
+        </div>
+
+        <div class="herramientas-botones">
+          <button id="btnResaltar" class="boton-secundario" type="button">
+            <span>✦</span> Resaltar favoritos
+          </button>
+          <button id="btnEstadisticas" class="boton-secundario" type="button">
+            <span>▥</span> Ver estadísticas
+          </button>
+        </div>
+
+        <p id="estadisticas" class="estadisticas-mensaje"
+           role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="cierre seccion">
+      <div class="cierre-icono">✦</div>
+      <span class="sobretitulo">TU AVENTURA CONTINÚA</span>
+      <h2>¿Listo para descubrir <span class="texto-degradado">más?</span></h2>
+      <p>Tu próximo personaje favorito puede estar a un solo clic.</p>
+      <a href="#catalogo" class="boton-principal">
+        Volver al catálogo <span>↑</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <a class="marca marca-pie" href="#inicio">
+      <span class="marca-icono">G<span>V</span></span>
+      <span class="marca-texto">GAME<span>VERSE</span></span>
+    </a>
+    <p>Una aventura por los universos de los videojuegos.</p>
+    <span class="pie-derechos">Proyecto educativo · 2026</span>
+  </footer>
+
+  <!-- FICHA DETALLADA DEL PERSONAJE -->
+  <div id="ficha" class="ficha-overlay" hidden>
+    <section class="ficha-ventana" role="dialog"
+             aria-modal="true" aria-labelledby="fichaTitulo">
+      <button id="btnCerrar" class="ficha-cerrar" type="button"
+              aria-label="Cerrar ficha">✕</button>
+
+      <div class="ficha-visual">
+        <span class="ficha-etiqueta">ARCHIVO DE PERSONAJE</span>
+        <div id="fichaImagen" class="ficha-imagen-contenedor"></div>
+        <div class="ficha-visual-decoracion">GAMEVERSE</div>
+      </div>
+
+      <div class="ficha-contenido">
+        <span class="sobretitulo">PERFIL DEL PERSONAJE</span>
+        <h2 id="fichaTitulo">Nombre del personaje</h2>
+        <div id="fichaChips" class="ficha-chips"></div>
+        <p id="fichaDesc" class="ficha-descripcion"></p>
+
+        <div class="ficha-datos-titulo">
+          <span>▤</span>
+          <h3>Información del personaje</h3>
+        </div>
+        <dl id="fichaDatos" class="ficha-datos"></dl>
+
+        <button id="fichaFav" class="boton-ficha-fav" type="button"
+                data-id="" aria-pressed="false">
+          ☆ Añadir a favoritos
+        </button>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>
