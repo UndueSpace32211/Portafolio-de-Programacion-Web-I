@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Practica 1 CSS</title>
+    <style>
+        #titulo1 {
+            background-color: #6C63FF;
+            color: white;
+        }
+        #poema1 {
+            background-color: #DFF6FF;
+            color: #222222;
+        }
+
+        .clase {
+            background-color: #E8E4FF;
+            color: #5B4B8A;
+        }
+        table {
+            border-collapse: collapse;
+        }
+
+        td {
+            border: 1px solid #555555;
+        }
+
+        .tabla-poemas {
+            width: 600px;
+        }
+        .titulo-poema {
+            background-color: #6C63FF;
+            color: white;
+        }
+        /* Encabezado SELECTOR */
+        .titulo-selector {
+            background-color: #00B8A9;
+            color: white;
+        }
+        /* Celda del poema */
+
+        .poema {
+            background-color: #DFF6FF;
+            color: #222222;
+        }
+
+        .selector {
+            background-color: #E8E4FF;
+            color: #5B4B8A;
+        }
+        .tabla-pequena {
+            margin-top: 15px;
+        }
+
+        .tabla-pequena td {
+            background-color: #B8F2E6;
+            color: #333333;
+            text-align: center;
+            width: 20px;
+            height: 20px;
+        }
+        input {
+            background-color: #F3E8FF;
+            border: 2px solid #6C63FF;
+            color: #333333;
+            padding: 5px;
+            margin-bottom: 3px;
+        }
+        /* Input seleccionado por ID */
+
+        #input1 {
+            background-color: #FFE4E1;
+            border: 2px solid #FF6B6B;
+        }
+
+
+      
+        .input2 {
+            background-color: #FFF3CD;
+            border: 2px solid #FFB703;
+        }
+        textarea {
+            background-color: #E0F7FA;
+            border: 2px solid #00B8A9;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!--
+        1: utilizando el atributo style
+        2: utilizando la etiqueta style
+    -->
+
+
+    <h2 style="color: #6C63FF; background-color: #B8F2E6;">
+        Incluyendo CSS al HTML
+    </h2>
+    <h3 style="color: white; background-color: #6C63FF;">
+        Tabla de poemas
+    </h3>
+<!-- ==TABLA DE POEMAS== -->
+
+    <table class="tabla-poemas" border="1">
+
+        <tr>
+
+            <td class="titulo-poema">
+                POEMA
+            </td>
+
+            <td class="titulo-selector">
+                SELECTOR
+            </td>
+        </tr>
+        <!-- PRIMER POEMA -->
+        <tr>
+            <td id="poema1">
+
+                Todavía tengo casi todos mis dientes casi todos
+                mis cabellos y poquísimas canas puedo hacer y
+                deshacer el amor trepar una escalera de dos en
+                dos y correr cuarenta metros detrás del ómnibus
+                o sea que no debería sentirme viejo pero el grave
+                problema es que antes no me fijaba en estos
+                detalles.
+            </td>
+            <td class="selector">
+
+                Selector por id
+                <br>
+                (poema1)
+            </td>
+        </tr>
+
+        <!-- SEGUNDO POEMA -->
+        <tr>
+    <td class="clase">
+
+    En las noches claras, resuelvo el problema de la
+            soledad del ser. Invito a la luna y con mi sombra
+                somos tres.
+            </td>
+            <td class="selector">
+                Selector por clase
+                <br>
+                (noches)
+            </td>
+        </tr>
+    </table>
+    <br>
+    <!-- ===TABLA PEQUEÑA=== -->
+
+    <table class="tabla-pequena" border="1">
+
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>2</td>
+        </tr>
+
+    </table>
+    <br>
+
+    <input type="text" value="texto ejemplo">
+    <br>
+
+    <input type="text" value="otro input">
+    <br>
+
+    <input type="text" value="otro input">
+
+
+    <br>
+    <br>
+         NUEVO FORMULARIO
+    <!--Crear un formulario, con 2 inputs de diferente tipo,
+        seleccionar por id y class para pintar,
+        agregar un textarea y pintar por nombre de etiqueta-->
+ <form>
+        <h3>Formulario</h3>
+        <!-- INPUT DE TIPO TEXT
+             SELECCIONADO POR ID -->
+
+        <label>Nombre:</label>
+
+        <input type="text" id="input1">
+        <br>
+        <br>
+        <!-- INPUT DE TIPO NUMBER
+             SELECCIONADO POR CLASS -->
+        <label>Edad:</label>
+        <input type="number" class="input2">
+        <br>
+        <br>
+        <!-- TEXTAREA
+             SELECCIONADO POR NOMBRE DE ETIQUETA -->
+        <label>Comentario:</label>
+        <br>
+<textarea rows="5" cols="40"></textarea>
+    </form>
+</body>
+
+</html>
