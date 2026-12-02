@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto y referencias | Alejandro Ovando</title>
+<link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body class="contact">
+<nav class="navbar site-nav"><div class="container">
+<a class="brand" href="index.html">AO<span>.</span></a>
+<div class="dropdown">
+<button class="btn menu-btn dropdown-toggle" data-bs-toggle="dropdown">☰ Explorar</button>
+<ul class="dropdown-menu dropdown-menu-end">
+<li><a class="dropdown-item" href="index.html">Inicio <small>01</small></a></li>
+<li><a class="dropdown-item" href="perfil.html">Perfil profesional <small>02</small></a></li>
+<li><a class="dropdown-item" href="experiencia.html">Experiencia <small>03</small></a></li>
+<li><a class="dropdown-item" href="formacion.html">Formación académica <small>04</small></a></li>
+<li><a class="dropdown-item" href="proyectos.html">Proyectos <small>05</small></a></li>
+<li><a class="dropdown-item" href="referencias.html">Contacto y referencias <small>06</small></a></li>
+</ul></div></div></nav>
+
+<header class="contact-head"><div class="container">
+<span class="eyebrow">06 / CONTACTO</span>
+<h1>Las buenas ideas<br>empiezan con un <em>hola.</em></h1>
+<div class="contact-orb">AO<span>↗</span></div>
+</div></header>
+
+<section class="container contact-layout">
+<div class="contact-info">
+<span class="eyebrow">INFORMACIÓN DE CONTACTO</span>
+<h2>Conectemos.</h2>
+<p>Para consultas académicas, colaboraciones o futuras oportunidades, puedes completar el formulario o utilizar los datos que se habiliten aquí.</p>
+<div class="contact-item"><b>⌖</b><div><small>UBICACIÓN</small><strong>Santa Cruz, Bolivia</strong></div></div>
+<div class="contact-item"><b>@</b><div><small>CORREO ELECTRÓNICO</small><strong>Agregar correo personal</strong></div></div>
+<div class="contact-item"><b>＋</b><div><small>TELÉFONO</small><strong>Agregar número de contacto</strong></div></div>
+<aside><small>DISPONIBILIDAD</small><p>Abierto a conocer proyectos, aprender y colaborar en iniciativas relacionadas con tecnología.</p></aside>
+</div>
+
+<div class="form-panel">
+<span class="eyebrow">FORMULARIO DE DEMOSTRACIÓN</span>
+<h2>Envíame un mensaje</h2>
+<p>Este formulario valida los campos, pero no envía información a un servidor.</p>
+<form id="contactForm" novalidate>
+<div class="form-floating mb-3"><input class="form-control" id="nombre" placeholder="Nombre completo" required><label for="nombre">Nombre completo</label></div>
+<div class="form-floating mb-3"><input class="form-control" id="correo" type="email" placeholder="Correo electrónico" required><label for="correo">Correo electrónico</label></div>
+<label class="form-label" for="asunto">Motivo de contacto</label>
+<select class="form-select mb-3" id="asunto" required>
+<option value="" selected disabled>Seleccionar una opción</option>
+<option>Consulta académica</option>
+<option>Colaboración en proyectos</option>
+<option>Oportunidad profesional</option>
+<option>Otro</option>
+</select>
+<label class="form-label" for="mensaje">Mensaje</label>
+<textarea class="form-control mb-4" id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+<button class="btn orange w-100" type="submit">Preparar mensaje ↗</button>
+<div id="formNotice" role="status" class="form-notice"></div>
+</form>
+</div>
+</section>
+
+<section class="references"><div class="container reference-grid">
+<div><span class="eyebrow">REFERENCIAS</span><h2>Referencias profesionales</h2><p>Sección reservada para incorporar referencias verificadas con autorización de las personas correspondientes.</p></div>
+<div class="reference-placeholder"><b>＋</b><strong>Espacio disponible</strong><small>Nombre · Cargo · Institución · Contacto autorizado</small></div>
+</div></section>
+
+<footer><div class="container foot"><a class="brand" href="index.html">AO<span>.</span></a><span>Portafolio académico · Alejandro Ovando · 2026</span><a href="referencias.html">Contacto ↗</a></div></footer>
+<script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/*aqui colocamos puro reglas*/
+
+#descripcion{
+color:rgb(177, 47, 86);
+background-color: rgb(211, 255, 205);
+font-family: 'courier new',courier,monospace;/*tipo de fuente*/
+font-size: 12px; /*tamaño de texto*/
+font-style:italic; /*cursiva*/
+font-weight:bold; /*negrilla*/
+}
+.titulo1{
+    color: aquamarine;
+    background-color: rgb(102, 68, 133);
+    font-family: 'courier new',courier,monospace;/*tipo de fuente*/
+font-size: 12px; /*tamaño de texto*/
+font-style:italic; /*cursiva*/
+font-weight:bold; /*negrilla*/
+}
+/*selecciona los productor para aplicar reglas*/
