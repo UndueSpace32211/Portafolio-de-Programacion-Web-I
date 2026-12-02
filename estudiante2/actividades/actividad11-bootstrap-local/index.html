@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Era de Gigantes: un sitio educativo para aprender sobre los dinosaurios y la prehistoria.">
+  <title>Era de Gigantes: Un viaje al mundo de los dinosaurios</title>
+
+  <!-- Bootstrap 5 (CSS) -->
+  <link rel="stylesheet" href="../../../bootstrap/css/bootstrap.min.css">
+
+  <!-- Tipografías redondeadas de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Nuestros estilos (van después de Bootstrap para poder sobrescribirlo) -->
+</head>
+<body>
+
+  <!-- ============ A. BARRA DE NAVEGACIÓN ============ -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-era fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">🦖 ERA DE GIGANTES</a>
+
+      <!-- Botón "hamburguesa" para celulares -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+              aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#dinosaurios">Dinosaurios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#curiosidades">Curiosidades</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============ B. PORTADA PRINCIPAL ============ -->
+    <header id="inicio" class="hero">
+      <!-- Decoración (aria-hidden: los lectores de pantalla la ignoran) -->
+      <span class="deco deco-1" aria-hidden="true">🌿</span>
+      <span class="deco deco-2" aria-hidden="true">🐾</span>
+      <span class="deco deco-3" aria-hidden="true">🦕</span>
+      <span class="deco deco-4" aria-hidden="true">🌴</span>
+
+      <div class="container text-center hero-contenido">
+        <p class="hero-etiqueta">Un viaje a la prehistoria</p>
+        <h1 class="hero-titulo">¡Explora el mundo de los dinosaurios!</h1>
+        <p class="hero-texto">
+          Hace millones de años, criaturas gigantes dominaban la Tierra.
+          Descubre cómo eran, qué comían y cómo sabemos tanto sobre ellas.
+        </p>
+        <a href="#dinosaurios" class="btn btn-aventura btn-lg">Comenzar aventura 🐾</a>
+      </div>
+    </header>
+
+    <!-- ============ C. CARRUSEL ============ -->
+    <section class="seccion seccion-crema" aria-labelledby="titulo-carrusel">
+      <div class="container">
+        <h2 id="titulo-carrusel" class="titulo-seccion text-center">Gigantes destacados</h2>
+        <p class="subtitulo-seccion text-center">Tres de los dinosaurios más famosos de todos los tiempos.</p>
+
+        <!-- Carrusel real de Bootstrap 5: cambia solo cada 5 segundos -->
+        <div id="carruselDinos" class="carousel slide carrusel-era" data-bs-ride="carousel" data-bs-interval="5000">
+
+          <!-- Indicadores (los puntitos de abajo) -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carruselDinos" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+            <button type="button" data-bs-target="#carruselDinos" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+            <button type="button" data-bs-target="#carruselDinos" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+          </div>
+
+          <div class="carousel-inner">
+
+            <!-- Diapositiva 1 -->
+            <div class="carousel-item active">
+              <img src="img/carrusel-trex.jpg" class="d-block w-100" alt="Ilustración de un Tiranosaurio rex rugiendo en un bosque prehistórico">
+              <div class="carrusel-degradado"></div>
+              <div class="carousel-caption carrusel-texto">
+                <h3>Tiranosaurio rex</h3>
+                <p>El gran depredador del Cretácico tardío, famoso por su poderosa mordida.</p>
+              </div>
+            </div>
+
+            <!-- Diapositiva 2 -->
+            <div class="carousel-item">
+              <img src="img/carrusel-triceratops.jpg" class="d-block w-100" alt="Ilustración de un Triceratops con tres cuernos caminando entre helechos">
+              <div class="carrusel-degradado"></div>
+              <div class="carousel-caption carrusel-texto">
+                <h3>Triceratops</h3>
+                <p>Un herbívoro con tres cuernos y una gran gola ósea para defenderse.</p>
+              </div>
+            </div>
+
+            <!-- Diapositiva 3 -->
+            <div class="carousel-item">
+              <img src="img/carrusel-spinosaurus.jpg" class="d-block w-100" alt="Ilustración de un Espinosaurio con vela en el lomo junto a un río">
+              <div class="carrusel-degradado"></div>
+              <div class="carousel-caption carrusel-texto">
+                <h3>Espinosaurio</h3>
+                <p>Un carnívoro enorme con una vela en el lomo que pasaba mucho tiempo cerca del agua.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Botones anterior / siguiente -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#carruselDinos" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carruselDinos" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ D. GALERÍA (6 TARJETAS) ============ -->
+    <section id="dinosaurios" class="seccion seccion-verde-claro" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <h2 id="titulo-galeria" class="titulo-seccion text-center">Conoce a los dinosaurios</h2>
+        <p class="subtitulo-seccion text-center">Seis especies para empezar tu colección de datos prehistóricos.</p>
+
+        <!--
+          row-cols-1    → 1 columna en celulares
+          row-cols-md-2 → 2 columnas en tabletas
+          row-cols-lg-3 → 3 columnas en computadoras
+        -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+          <!-- Tarjeta 1: Tiranosaurio rex -->
+          <div class="col">
+            <article class="card tarjeta-dino h-100">
+              <div class="tarjeta-imagen">
+                <img src="img/trex.jpg" class="card-img-top" alt="Tiranosaurio rex de pie, con la boca abierta">
+              </div>
+              <div class="card-body">
+                <span class="etiqueta etiqueta-carnivoro">🍖 Carnívoro</span>
+                <h3 class="card-title">Tiranosaurio rex</h3>
+                <p class="card-text">Vivió hace unos 68 a 66 millones de años. Medía cerca de 12 metros y tenía dientes enormes y brazos muy pequeños.</p>
+                <p class="dato-curioso"><strong>💡 Dato curioso:</strong> su mordida es una de las más fuertes que se conocen entre los animales terrestres.</p>
+                <a href="https://es.wikipedia.org/wiki/Tyrannosaurus_rex" class="btn btn-aprender" target="_blank" rel="noopener">Aprender más</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tarjeta 2: Triceratops -->
+          <div class="col">
+            <article class="card tarjeta-dino h-100">
+              <div class="tarjeta-imagen">
+                <img src="img/triceratops.jpg" class="card-img-top" alt="Triceratops mostrando sus tres cuernos y su gola ósea">
+              </div>
+              <div class="card-body">
+                <span class="etiqueta etiqueta-herbivoro">🌿 Herbívoro</span>
+                <h3 class="card-title">Triceratops</h3>
+                <p class="card-text">Vivió al final del Cretácico. Medía unos 8 o 9 metros y tenía tres cuernos y una gran gola ósea detrás de la cabeza.</p>
+                <p class="dato-curioso"><strong>💡 Dato curioso:</strong> su nombre significa «cara de tres cuernos».</p>
+                <a href="https://es.wikipedia.org/wiki/Triceratops" class="btn btn-aprender" target="_blank" rel="noopener">Aprender más</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tarjeta 3: Velociraptor -->
+          <div class="col">
+            <article class="card tarjeta-dino h-100">
+              <div class="tarjeta-imagen">
+                <img src="img/velociraptor.jpg" class="card-img-top" alt="Velociraptor con plumas corriendo sobre un terreno arenoso">
+              </div>
+              <div class="card-body">
+                <span class="etiqueta etiqueta-carnivoro">🍖 Carnívoro</span>
+                <h3 class="card-title">Velociraptor</h3>
+                <p class="card-text">Vivió hace unos 75 millones de años en lo que hoy es Mongolia. Era pequeño, ágil y tenía una garra curva en cada pie.</p>
+                <p class="dato-curioso"><strong>💡 Dato curioso:</strong> era mucho más pequeño que en las películas, del tamaño aproximado de un pavo grande, y tenía plumas.</p>
+                <a href="https://es.wikipedia.org/wiki/Velociraptor" class="btn btn-aprender" target="_blank" rel="noopener">Aprender más</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tarjeta 4: Braquiosaurio -->
+          <div class="col">
+            <article class="card tarjeta-dino h-100">
+              <div class="tarjeta-imagen">
+                <img src="img/brachiosaurus.jpg" class="card-img-top" alt="Braquiosaurio de cuello largo comiendo hojas de los árboles altos">
+              </div>
+              <div class="card-body">
+                <span class="etiqueta etiqueta-herbivoro">🌿 Herbívoro</span>
+                <h3 class="card-title">Braquiosaurio</h3>
+                <p class="card-text">Vivió en el Jurásico tardío, hace unos 150 millones de años. Su largo cuello le permitía comer hojas de las copas de los árboles.</p>
+                <p class="dato-curioso"><strong>💡 Dato curioso:</strong> sus patas delanteras eran más largas que las traseras, por eso su cuerpo se inclinaba hacia arriba.</p>
+                <a href="https://es.wikipedia.org/wiki/Brachiosaurus" class="btn btn-aprender" target="_blank" rel="noopener">Aprender más</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tarjeta 5: Espinosaurio -->
+          <div class="col">
+            <article class="card tarjeta-dino h-100">
+              <div class="tarjeta-imagen">
+                <img src="img/spinosaurus.jpg" class="card-img-top" alt="Espinosaurio con una gran vela en el lomo cerca de un río">
+              </div>
+              <div class="card-body">
+                <span class="etiqueta etiqueta-carnivoro">🍖 Carnívoro</span>
+                <h3 class="card-title">Espinosaurio</h3>
+                <p class="card-text">Vivió hace unos 99 a 93 millones de años en el norte de África. Tenía un hocico alargado y una vela sobre el lomo.</p>
+                <p class="dato-curioso"><strong>💡 Dato curioso:</strong> se cree que cazaba peces y pasaba mucho tiempo en el agua o cerca de ella.</p>
+                <a href="https://es.wikipedia.org/wiki/Spinosaurus" class="btn btn-aprender" target="_blank" rel="noopener">Aprender más</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tarjeta 6: Estegosaurio -->
+          <div class="col">
+            <article class="card tarjeta-dino h-100">
+              <div class="tarjeta-imagen">
+                <img src="img/stegosaurus.jpg" class="card-img-top" alt="Estegosaurio con placas en el lomo y espinas en la cola">
+              </div>
+              <div class="card-body">
+                <span class="etiqueta etiqueta-herbivoro">🌿 Herbívoro</span>
+                <h3 class="card-title">Estegosaurio</h3>
+                <p class="card-text">Vivió en el Jurásico tardío, hace unos 155 a 145 millones de años. Tenía placas óseas en el lomo y espinas en la cola.</p>
+                <p class="dato-curioso"><strong>💡 Dato curioso:</strong> su cerebro era pequeño en comparación con su cuerpo de varios metros de largo.</p>
+                <a href="https://es.wikipedia.org/wiki/Stegosaurus" class="btn btn-aprender" target="_blank" rel="noopener">Aprender más</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ E. LÍNEA DEL TIEMPO ============ -->
+    <section id="historia" class="seccion seccion-crema" aria-labelledby="titulo-historia">
+      <div class="container">
+        <h2 id="titulo-historia" class="titulo-seccion text-center">Línea del tiempo</h2>
+        <p class="subtitulo-seccion text-center">Los dinosaurios vivieron durante la Era Mesozoica, dividida en tres períodos.</p>
+
+        <div class="row g-4 linea-tiempo">
+
+          <div class="col-12 col-lg-4">
+            <div class="periodo periodo-triasico h-100">
+              <div class="periodo-icono" aria-hidden="true">🌋</div>
+              <span class="periodo-fecha">Hace 252 – 201 millones de años</span>
+              <h3>Triásico</h3>
+              <p>Los continentes estaban unidos en uno solo, llamado Pangea. El clima era muy cálido y seco. Aquí aparecieron los primeros dinosaurios, que eran pequeños y rápidos.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <div class="periodo periodo-jurasico h-100">
+              <div class="periodo-icono" aria-hidden="true">🌴</div>
+              <span class="periodo-fecha">Hace 201 – 145 millones de años</span>
+              <h3>Jurásico</h3>
+              <p>Pangea comenzó a separarse y el clima se volvió más húmedo, con selvas muy verdes. Dominaron los dinosaurios de cuello largo, como el Braquiosaurio, y aparecieron los primeros pájaros.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-4">
+            <div class="periodo periodo-cretacico h-100">
+              <div class="periodo-icono" aria-hidden="true">🌸</div>
+              <span class="periodo-fecha">Hace 145 – 66 millones de años</span>
+              <h3>Cretácico</h3>
+              <p>Aparecieron las plantas con flores. Vivieron el Tiranosaurio rex y el Triceratops. El período terminó con una extinción masiva que acabó con los dinosaurios no avianos.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ F. CURIOSIDADES ============ -->
+    <section id="curiosidades" class="seccion seccion-turquesa" aria-labelledby="titulo-curiosidades">
+      <div class="container">
+        <h2 id="titulo-curiosidades" class="titulo-seccion text-center">Curiosidades prehistóricas</h2>
+        <p class="subtitulo-seccion text-center">Datos que quizás no conocías.</p>
+
+        <div class="row g-4">
+
+          <div class="col-12 col-md-4">
+            <div class="bloque-curiosidad h-100">
+              <div class="curiosidad-icono" aria-hidden="true">🪶</div>
+              <h3>¡Tenían plumas!</h3>
+              <p>Se han encontrado fósiles de varios dinosaurios con plumas o estructuras parecidas, sobre todo entre los terópodos pequeños como el Velociraptor.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="bloque-curiosidad h-100">
+              <div class="curiosidad-icono" aria-hidden="true">🐦</div>
+              <h3>Sus descendientes vuelan</h3>
+              <p>Las aves actuales descienden de dinosaurios terópodos. Por eso, en cierto modo, los dinosaurios nunca desaparecieron del todo.</p>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <div class="bloque-curiosidad h-100">
+              <div class="curiosidad-icono" aria-hidden="true">🦴</div>
+              <h3>Los fósiles cuentan historias</h3>
+              <p>Huesos, dientes, huellas y huevos fosilizados permiten a los paleontólogos averiguar cómo vivían, qué comían y cómo se movían.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ G. SECCIÓN FINAL ============ -->
+    <section class="seccion seccion-final text-center" aria-labelledby="titulo-final">
+      <div class="container">
+        <h2 id="titulo-final" class="titulo-seccion">¡La aventura continúa!</h2>
+        <p class="texto-final">
+          La paleontología sigue descubriendo nuevas especies cada año.
+          Quizás tú seas quien encuentre el próximo gran fósil. ¡Sigue explorando, preguntando y aprendiendo!
+        </p>
+        <a href="#inicio" class="btn btn-aventura btn-lg">Volver al inicio ⬆️</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ H. PIE DE PÁGINA ============ -->
+  <footer class="pie">
+    <div class="container text-center">
+      <p class="pie-nombre">🦖 Era de Gigantes</p>
+      <p class="pie-descripcion">Un sitio educativo para descubrir los dinosaurios y la historia de la vida en la Tierra.</p>
+      <p class="pie-copy">&copy; <span id="anio">2026</span> Era de Gigantes. Proyecto educativo.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 (JavaScript: necesario para el menú y el carrusel) -->
+  <script src="../../../bootstrap/js/bootstrap.bundle.min.js"></script>
+  <!-- Nuestro script -->
+</body>
+</html>
